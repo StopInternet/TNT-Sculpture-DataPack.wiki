@@ -29,4 +29,4 @@
 また、設置が終わると自動的にスペクテイターになります。
 クリエイティブモードに戻りたい場合、TNT設置終了後に表示される[終了する]をくりっくしてください
 
-![](https://user-images.githubusercontent.com/69037662/104807749-8518e400-5824-11eb-9ab3-e95d39215922.png)
+![](https://user-images.githubusercontent.com/69037662/104807761-ac6fb100-5824-11eb-8db0-a89a6e15bb2c.png)
