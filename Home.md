@@ -4,6 +4,10 @@
  チャット欄にこのように表示されます。
  ![](https://user-images.githubusercontent.com/69037662/104807324-872d7380-5821-11eb-93d5-daf13441afb6.png)
 
+TABキーを押すとTNTを設置した数がカウントされるようになります。
+TNTを何個置いたか確認する場合をTABキーをおしてください。
+![](https://user-images.githubusercontent.com/69037662/104807782-dc1eb900-5824-11eb-9365-27a2ae5f681c.png)
+
  /function tnt:startをチャット欄で打つと、
  このように表示されるので
  [ここをクリックしてスタート！]をクリックしてください
